@@ -197,9 +197,8 @@ other tools.  See this [page](https://github.com/skiphansen/panog2_dz22#edid-inf
 
 ## resetOutTest
 
-Resets the Pano causing the current bitstream to be reloaded?  Note this is NOT the same as a power on reset.
-I was testing a golden image and the command appeared to cause the bitstream to reload, at least a new DHCP
-cycle occurred.  I had a custom multiboot image and it was NOT started until I power cycled the Pano.
+Loads the **Golden** bitstream. Note: this is NOT the same as a power on reset which causes
+the multiboot bitstream to be loaded.
 
 ```
 Running Test = resetOutTest
